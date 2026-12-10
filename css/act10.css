@@ -1,0 +1,30 @@
+.cartelera1{
+    width: 200px;
+    height: auto;
+
+
+}
+.cartelera2{
+width: 200px;
+height: auto;
+
+
+}
+.cartelera3{
+width: 200px;
+height: auto;
+
+
+}
+a{
+    color: rgb(105, 6, 151);
+    text-decoration: none;
+}
+a:visited{
+    color: blue;
+    text-decoration: overline;
+}
+a:hover{
+    color: rgb(210, 30, 180);
+text-decoration: underline;
+}
