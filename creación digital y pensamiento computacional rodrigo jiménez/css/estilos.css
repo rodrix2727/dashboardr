@@ -1,0 +1,35 @@
+* {box-sizing:border-box}
+:root {--tinta:#202f45;--azul:#1559ae;--papel:#ffffff}
+body {margin:0;background:var(--papel);color:var(--tinta);font:1rem/1.55 Inter,system-ui,sans-serif}
+header,main,footer {width:min(1080px,92%);margin:auto}
+header {display:flex;align-items:center;justify-content:space-between;padding:1.2rem 0;gap:1rem}
+header strong {display:flex;align-items:center;gap:.7rem;line-height:1.15}
+header img {object-fit:contain;flex-shrink:0}
+@media(max-width:480px){header img{width:44px;height:44px}}
+a {color:var(--azul);text-underline-offset:.25em}
+.portada {position:relative;isolation:isolate;overflow:hidden;padding:clamp(2rem,6vw,5rem);border-radius:1.5rem;background:#124485;color:white}
+.portada small {color:#deebff}
+h1 {font:normal clamp(2.6rem,6vw,5.4rem)/1.02 Georgia,serif;letter-spacing:-.045em;margin:.4em 0 .25em;max-width:76%;overflow-wrap:anywhere}
+.portada p {max-width:64%;margin:0}
+.simbolo {position:absolute;z-index:-1;right:3%;top:50%;transform:translateY(-50%) rotate(-12deg);font:bold clamp(4rem,12vw,10rem)/1 monospace;color:#679de2}
+small {font:700 .77rem/1.4 monospace;letter-spacing:.08em}
+aside {display:grid;grid-template-columns:1fr 2fr;gap:1rem;padding:2rem 0;border-bottom:1px solid #d4d8df;align-items:baseline}
+aside p,aside h2 {margin:0}
+h2 {font:normal 2rem Georgia,serif}
+nav {display:flex;gap:.45rem;flex-wrap:wrap}
+button {border:1px solid #939395;background:transparent;color:var(--tinta);padding:.55rem 1rem;border-radius:2rem;cursor:pointer;font:inherit}
+button[aria-pressed=true] {background:var(--tinta);border-color:var(--tinta);color:white}
+h3 {font-size:1.35rem;margin:2.2rem 0 .75rem}
+.rejilla {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.9rem}
+article {background:white;border:1px solid #d7dce4;border-top:4px solid #1b6ad1;padding:1.25rem;border-radius:.65rem;display:flex;flex-direction:column;align-items:flex-start}
+.grupo:nth-of-type(2) article {border-top-color:#687890}
+.grupo:nth-of-type(3) article {border-top-color:#344e76}
+article small,article span {color:#506077}
+h4 {font-size:1.2rem;line-height:1.25;margin:.6rem 0}
+article p {margin:0 0 1.3rem}
+article span,article a {font-size:.875rem;margin-top:auto}
+a:hover {color:#103d76}
+button:hover {border-color:var(--tinta)}
+:focus-visible {outline:3px solid #1b6ad1;outline-offset:3px}
+footer {padding:2rem 0;margin-top:3rem;border-top:1px solid #d4d8df}
+@media(max-width:600px){aside{grid-template-columns:1fr}.simbolo{display:none}.portada p,h1{max-width:100%}header{font-size:.9rem}}

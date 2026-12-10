@@ -1,0 +1,12 @@
+.fondo{
+    background-color: bisque;
+}
+.restaurante{
+    width: 400px;
+    background-color: aliceblue;
+    border: 2px solid black;
+    color: cadetblue;
+}
+.nombre{
+    color: brown;
+}

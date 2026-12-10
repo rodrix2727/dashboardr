@@ -1,0 +1,44 @@
+/* CSS separado del HTML y del JavaScript */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 28px 16px;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f9;
+    color: #1b2940;
+}
+.tarjeta {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 26px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+h1 { margin-top: 0; color: #174d82; }
+h2 { font-size: 1.2rem; }
+label { display: block; margin-top: 16px; font-weight: bold; }
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    font-size: 1rem;
+    border: 1px solid #aebccc;
+    border-radius: 6px;
+}
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    font-size: 1rem;
+    color: white;
+    background-color: #175c9d;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+}
+button:hover { background-color: #104878; }
+button.secundario { background-color: #48617b; }
+hr { border: 0; border-top: 1px solid #d4dfeb; margin-top: 24px; }
+#resultado, #clasificacion, #detalle { line-height: 1.5; }

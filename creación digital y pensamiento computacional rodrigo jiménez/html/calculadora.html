@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 1.13 A - Calculadora de notas</title>
+    <!-- Enlazamos el archivo CSS -->
+    <link rel="stylesheet" href="../css/calculadora.css">
+</head>
+<body>
+    <main class="tarjeta">
+        <h1>Calculadora de notas</h1>
+        <p>Introduce las tres calificaciones (de 0 a 10).</p>
+
+        <label for="nota1">Nota 1</label>
+        <input type="number" id="nota1" min="0" max="10" step="any">
+
+        <label for="nota2">Nota 2</label>
+        <input type="number" id="nota2" min="0" max="10" step="any">
+
+        <label for="nota3">Nota 3</label>
+        <input type="number" id="nota3" min="0" max="10" step="any">
+
+        <button type="button" onclick="calcularMedia()">Calcular media</button>
+
+        <h2>Resultado</h2>
+        <p id="resultado">Todavía no has calculado ninguna media.</p>
+        <p id="clasificacion"></p>
+
+        <hr>
+        <p>Medias calculadas correctamente: <strong id="contador">0</strong></p>
+
+        <button type="button" class="secundario" onclick="cambiarDetalle()">
+            Mostrar / ocultar explicación
+        </button>
+        <p id="detalle">Explicación oculta.</p>
+    </main>
+
+    <!-- El JavaScript se carga desde un archivo independiente -->
+    <script src="../js/calculadora.js"></script>
+</body>
+</html>
