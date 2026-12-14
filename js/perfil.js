@@ -1,6 +1,6 @@
 // Personaliza estos tres textos con tus propias palabras.
 const perfil = {
-  nombre: "Nombre y apellidos",
+  nombre: "Rodrigo Jiménez Martínez ",
   bio: "Este es mi cuaderno de desarrollo web en el IES María Inmaculada.",
   aprendido: "He aprendido a organizar una página con HTML, a darle estilo con CSS y a responder a las acciones del usuario con JavaScript."
 };
